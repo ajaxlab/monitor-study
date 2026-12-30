@@ -2,7 +2,8 @@
   "explorer.fileNesting.enabled": true,
   "explorer.fileNesting.expand": false,
   "explorer.fileNesting.patterns": {
-    "package.json": "pnpm-lock.yaml, tsconfig.json"
+    "package.json": "pnpm-lock.yaml, tsconfig.json",
+    "docker-compose.yml": "docker-compose.yml, prometheus.yml"
   },
   "files.insertFinalNewline": true
 }

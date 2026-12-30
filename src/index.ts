@@ -48,7 +48,8 @@ app.get('/', (_req, res) => {
   res.send("<h1>CPU, MEMORY Monitoring</h1><a href='/metrics'>/metrics 보기</a>")
 })
 
-app.get('/metrics', async (_req, res) => {
+app.get('/metrics', async (req, res) => {
+  console.log('/metrics', req.get('user-agent'), req.ip)
   res.set('Content-Type', register.contentType)
   res.send(await register.metrics())
 })
